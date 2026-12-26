@@ -17,5 +17,11 @@ jobs:
       - name: Setup Geode SDK & Build
         uses: geode-sdk/build-geode-mod@main
         with:
-          platform: android64
-          upload-artifact: true
+          configure-args: -DGEODE_TARGET_PLATFORM=Android64
+
+      - name: Upload Geode Mod Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: hide-xdbot-btn-android64
+          path: "**/*.geode"
+          if-no-files-found: error
