@@ -1,0 +1,21 @@
+{
+	"geode": "6.2.0",
+	"gd": {
+		"android": "2.2091",
+		"win": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "custom.hide-xdbot-btn",
+	"name": "Hide xdBot Button",
+	"version": "v1.0.0",
+	"developer": "CustomUser",
+	"description": "Menyembunyikan tombol xdBot di PauseLayer.",
+	"dependencies": [
+		{
+			"id": "geode.node-ids",
+			"version": ">=1.0.0",
+			"importance": "required"
+		}
+	]
+}
